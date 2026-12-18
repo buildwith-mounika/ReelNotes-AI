@@ -1,2 +1,2 @@
-# ReelNotes-AI
-An AI-powered YouTube video summarizer using Flask, Python, and Ollama to generate notes in English and Telugu.
+# Reel_notes_AI
+AI-powered web application that summarizes YouTube videos into simple English or Telugu notes using Flask, Gemini AI, and the YouTube Transcript API.
